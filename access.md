@@ -5,7 +5,7 @@
 
 ---
 
-## Create new access token
+## Create access token
 
 **Method** : `POST`
 
@@ -79,7 +79,7 @@ set-cookie: sid=3e61cad2f7ca84fc6616a819bc7999d5a79ce6c29cc29a70d1f2edd525cc550e
 }
 ```
 
-## Delete existing access token
+## Invalidate access token
 
 **Method** : `DELETE`
 
