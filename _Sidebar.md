@@ -1,3 +1,9 @@
 **Accounting API Documentation**
 * Account management
-  * [Access Token](./access.md)
+  * Manage user API tokens
+    * [Create access token](./access#create-access-token)
+    * [Invalidate access token](./access#invalidate-access-token)
+  * Manage user journal database
+    * [Link user journal database](./database#link-user-journal-database)
+    * [View stored database connection](./database#view-stored-database-connection)
+    * [Remove link to journal database](./database#remove-link-to-journal-database)
