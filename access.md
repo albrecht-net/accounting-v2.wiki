@@ -1,7 +1,7 @@
 # Manage user API tokens
 
-- Create new tokens to access the API with cookie or access key
-- Invalidate one or all access token for selected user
+- Create new access token or session cookie to access the API
+- Invalidate access token for authenticated user
 
 ---
 
@@ -16,12 +16,15 @@
 ---
 
 ### Request
-**Query Parameters**
-| name | data type | description |
-|---   |---        |---          |
-| username | string | Required. |
-| password | string | Required. |
-| remember | boolean | Optional. Default: false |
+
+**Path Parameters**
+
+**Body**
+| Parameter | Type | Required | Default | Description |
+|---        |---   |---       |---      |---          |
+| username | string | x | n/a ||
+| password | string | x | n/a ||
+| remember | boolean || false | On true set session maximum age to configuration value 'session.max_lifetime'. On false the session invalidates after inactivity based of the configuration value set at 'session.inactive_time'. |
 
 **Request Sample**
 ```HTTP
@@ -36,6 +39,7 @@ Host: https://accounting.tld
 ```
 
 ### Successful response
+
 **Status code** : `200 OK`
 
 ```JSON
@@ -60,6 +64,7 @@ set-cookie: sid=3e61cad2f7ca84fc6616a819bc7999d5a79ce6c29cc29a70d1f2edd525cc550e
 ```
 
 ### Error response
+
 **Status code** : `401 Unauthorized`
 
 ```JSON
@@ -86,6 +91,9 @@ set-cookie: sid=3e61cad2f7ca84fc6616a819bc7999d5a79ce6c29cc29a70d1f2edd525cc550e
 
 ### Request
 
+**Path Parameters**
+
+**Body**
 
 **Request Sample**
 ```HTTP
@@ -97,6 +105,7 @@ Cookie: sid=yoursessiontoken
 ```
 
 ### Successful response
+
 **Status code** : `200 OK`
 
 ```JSON
