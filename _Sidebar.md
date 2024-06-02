@@ -7,3 +7,5 @@
     * [Link user journal database](./database#link-user-journal-database)
     * [View stored database connection](./database#view-stored-database-connection)
     * [Remove link to journal database](./database#remove-link-to-journal-database)
+  * Change user password
+    * [Change user password](./password#change-user-password-1)
