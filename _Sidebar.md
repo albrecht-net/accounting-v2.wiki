@@ -9,3 +9,10 @@
     * [Remove link to journal database](./database#remove-link-to-journal-database)
   * Change user password
     * [Change user password](./password#change-user-password-1)
+* Journal database
+  * 'classification' records in user database
+    * [Get classification details](./classification.md#get-classification-details)
+    * [List classifications](./classification.md#list-classifications)
+    * [Create classification](./classification.md#create-classification)
+    * [Update classification](./classification.md#update-classification)
+    * [Delete classification](./classification.md#delete-classification)
