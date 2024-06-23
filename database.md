@@ -68,7 +68,7 @@ Returns the version of the MySQL server if connection check is successfull.
 {
     "error": {
         "code": 2002,
-        "message": "Cannot connect to user database, check given credentials. MySQL said: #2002 - php_network_getaddresses: getaddrinfo for user-journal.db.tld failed: No address associated with hostname"
+        "message": "Cannot connect to user database, check given credentials. MySQL said: php_network_getaddresses: getaddrinfo for user-journal.db.tld failed: No address associated with hostname"
     },
     "result": {
         "server_info": "unknown"
@@ -124,7 +124,7 @@ Return MySQL error code and message if connection check fails.
 {
     "error": {
         "code": 2002,
-        "message": "Cannot establish test connenction to user database. MySQL said: #2002 - php_network_getaddresses: getaddrinfo for user-journal.db.tld failed: No address associated with hostname"
+        "message": "Cannot establish test connenction to user database. MySQL said: php_network_getaddresses: getaddrinfo for user-journal.db.tld failed: No address associated with hostname"
     },
     "result": {
         "db_host": "user-journal.db.tld",
@@ -143,7 +143,7 @@ Connection test fails if no credentials are stored.
 {
     "error": {
         "code": 0,
-        "message": "Cannot establish test connenction to user database. MySQL said: #0 - No user database credentials found for current user."
+        "message": "Cannot establish test connenction to user database. MySQL said: No user database credentials found for current user."
     },
     "result": {
         "db_host": null,
